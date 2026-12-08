@@ -10,6 +10,7 @@ import {
 } from "@/components/EmailTemplates";
 import { captureException } from "@sentry/nextjs";
 import { ReactNode } from "react";
+import { z } from "zod";
 
 function getResendKey(): string {
   const key = process.env.RESEND_PRIVATE_KEY;
@@ -82,7 +83,7 @@ export async function POST(request: NextRequest): Promise<NextResponse> {
     if (!parsed.success) {
       return NextResponse.json(
         {
-          error: parsed.error.flatten(),
+          error: z.flattenError(parsed.error),
           success: false,
         },
         { status: 400 },
