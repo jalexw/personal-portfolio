@@ -12,21 +12,21 @@
     "build:resume-pdf": "bun run ./scripts/build-resume-pdf.ts"
   },
   "dependencies": {
-    "@hookform/resolvers": "3.9.0",
+    "@hookform/resolvers": "7.0.12",
     "@next/third-parties": "16.4.5",
     "@react-three/drei": "10.7.7",
     "@react-three/fiber": "9.4.0",
     "@react-three/postprocessing": "3.0.4",
     "@schemavaults/theme": "0.30.0",
-    "@schemavaults/ui": "0.125.0",
-    "@sentry/nextjs": "10.70.0",
+    "@schemavaults/ui": "0.126.4",
+    "@sentry/nextjs": "11.24.0",
     "lucide-react": "0.575.0",
     "next": "16.4.5",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "resend": "6.11.0",
     "three": "0.181.0",
-    "zod": "3.25.76",
+    "zod": "4.6.7",
     "zustand": "5.0.8"
   },
   "devDependencies": {
@@ -34,7 +34,7 @@
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "@types/three": "0.181.0",
-    "@types/bun": "1.4.4",
+    "@types/bun": "1.4.5",
     "autoprefixer": "10.4.21",
     "postcss": "8.5.26",
     "tailwindcss": "3.4.17",
@@ -48,5 +48,5 @@
     "@typescript-eslint/parser": "8.49.0",
     "eslint-config-next": "16.4.5"
   },
-  "packageManager": "bun@1.4.4"
+  "packageManager": "bun@1.4.5"
 }
